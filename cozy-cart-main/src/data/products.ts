@@ -1,0 +1,78 @@
+import { Product } from "@/types";
+
+export const products: Product[] = [
+  {
+    id: "1",
+    name: "Minimal Ceramic Vase",
+    price: 89.00,
+    description: "Handcrafted ceramic vase with a modern silhouette. Perfect for showcasing your favorite blooms or as a standalone sculptural piece.",
+    image: "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=600&q=80",
+    category: "Home Decor",
+    inStock: true,
+  },
+  {
+    id: "2",
+    name: "Linen Throw Blanket",
+    price: 145.00,
+    description: "Soft, breathable linen blanket in a timeless neutral tone. Perfect for adding texture to your living space.",
+    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
+    category: "Textiles",
+    inStock: true,
+  },
+  {
+    id: "3",
+    name: "Wooden Serving Board",
+    price: 65.00,
+    description: "Sustainable acacia wood serving board with organic curves. Ideal for entertaining or everyday use.",
+    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80",
+    category: "Kitchen",
+    inStock: true,
+  },
+  {
+    id: "4",
+    name: "Cotton Canvas Tote",
+    price: 48.00,
+    description: "Sturdy organic cotton tote with reinforced handles. Spacious enough for market runs or beach days.",
+    image: "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&q=80",
+    category: "Accessories",
+    inStock: true,
+  },
+  {
+    id: "5",
+    name: "Terracotta Planter Set",
+    price: 72.00,
+    description: "Set of three hand-finished terracotta planters in varying sizes. Drainage holes included.",
+    image: "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&q=80",
+    category: "Home Decor",
+    inStock: false,
+  },
+  {
+    id: "6",
+    name: "Wool Blend Cushion",
+    price: 98.00,
+    description: "Luxuriously soft cushion with a textured weave. Removable cover for easy care.",
+    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80",
+    category: "Textiles",
+    inStock: true,
+  },
+  {
+    id: "7",
+    name: "Brass Candle Holder",
+    price: 54.00,
+    description: "Elegant brass candle holder with a matte finish. Creates ambient lighting for any space.",
+    image: "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600&q=80",
+    category: "Home Decor",
+    inStock: true,
+  },
+  {
+    id: "8",
+    name: "Stoneware Mug Set",
+    price: 42.00,
+    description: "Set of two artisan stoneware mugs with a speckled glaze. Microwave and dishwasher safe.",
+    image: "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600&q=80",
+    category: "Kitchen",
+    inStock: true,
+  },
+];
+
+export const categories = ["All", "Home Decor", "Textiles", "Kitchen", "Accessories"];
